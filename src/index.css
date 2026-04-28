@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0e0e0e;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Stitch Design System Styles */
+.glass-panel {
+  background: rgba(34, 34, 34, 0.7);
+  backdrop-filter: blur(30px);
+  border: 1px solid rgba(153, 247, 255, 0.15);
+  border-radius: 8px;
+}
+
+.glass-panel-high {
+  background: rgba(42, 42, 42, 0.8);
+  backdrop-filter: blur(40px);
+  border: 1px solid rgba(153, 247, 255, 0.2);
+  border-radius: 8px;
+}
+
+.primary-glow {
+  color: #99f7ff;
+  text-shadow: 0 0 20px rgba(0, 242, 255, 0.3);
+}
+
+.secondary-glow {
+  color: #ff725e;
+  text-shadow: 0 0 20px rgba(192, 1, 0, 0.3);
+}
+
+.plasma-button {
+  background: #00f1fe;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: all 200ms ease-out;
+  box-shadow: 0 0 20px 0px rgba(0, 242, 255, 0.15);
+}
+
+.plasma-button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px 0px rgba(0, 242, 255, 0.25);
+}
+
+.ghost-button {
+  background: transparent;
+  color: #99f7ff;
+  border: 1px solid rgba(153, 247, 255, 0.2);
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: all 200ms ease-out;
+}
+
+.ghost-button:hover {
+  border-color: rgba(153, 247, 255, 0.4);
+  box-shadow: 0 0 20px 0px rgba(0, 242, 255, 0.15);
+}
+
+.data-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(153, 247, 255, 0.15);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  padding: 12px 0;
+  transition: all 200ms ease-out;
+}
+
+.data-input:focus {
+  outline: none;
+  border-bottom-color: #00f1fe;
+  background: rgba(30, 30, 30, 0.5);
+  box-shadow: 0 0 20px 0px rgba(0, 242, 255, 0.15);
+}
+
+.pulse-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00f1fe;
+  animation: breathing 2s ease-in-out infinite;
+}
+
+.pulse-indicator.alert {
+  background: #ff725e;
+}
+
+@keyframes breathing {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
